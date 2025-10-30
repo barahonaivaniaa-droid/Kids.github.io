@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas</title>
+    <link rel="stylesheet" href="entre.css">
+    <link rel="icon" href="poke-removebg-preview.png">
+</head>
+<body>
+    <div class="enca">
+        <div class="carrusel">
+            <div class="encabezado">
+                <h1>¡Vamos a sumar, restar y multiplicar!</h1>
+            </div>
+            <div class="carrusel-track">
+                <div class="carrusel-item">
+                    <img src="poke1.jpg" alt="" class="img-enca">
+                </div>
+                <div class="carrusel-item">
+                    <img src="poke2.jpg" alt="" class="img-enca">
+                </div>
+                <div class="carrusel-item">
+                    <img src="poke3.jpg" alt="" class="img-enca">
+                </div>
+                <div class="carrusel-item">
+                    <img src="poke4.jpg" alt="" class="img-enca">
+                </div>
+                <div class="carrusel-item">
+                    <img src="poke5.jpg" alt="" class="img-enca">
+                </div>
+            </div>
+        </div>
+
+        <div class="nav">
+            <div class="nav-items">
+                <a href="http://127.0.0.1:5501/kids!/index.html">Juegos</a>
+            </div>
+
+            <div class="nav-items">
+                <a href="http://127.0.0.1:5501/kids!/enemi.html">Vocales</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="panel-lateral">
+            <h3>Niveles</h3>
+            <div>
+                <label><input type="radio" name="operacion" value="+" checked> Nivel 1 (Sumas)</label>
+                <label><input type="radio" name="operacion" value="-"> Nivel 2 (Restas)</label>
+                <label><input type="radio" name="operacion" value="*"> Nivel 3 (Multiplicaciones)</label>
+            </div>
+            
+        <!-- 🔹 Estos elementos ahora están FUERA del panel lateral -->
+        <div class="botones">
+            <button id="calcular" class="b1">Iniciar / Nueva partida</button>
+        </div>
+
+        <div class="info" style="margin-top:12px; font-size:0.95rem;">
+            Tiempo: <span id="tiempo">30</span>s <br>
+            Aciertos: <span id="aciertos">0</span>/3
+        </div>
+        </div>
+        <!-- 🔹 Hasta aquí se movió el bloque -->
+
+        <div class="juego-wrapper">
+            <div class="juego-container">
+                <div class="tarjeta"><img id="img1" alt=""></div>
+                <div class="operador" id="operador">+</div>
+                <div class="tarjeta"><img id="img2" alt=""></div>
+            </div>
+
+            <div class="opciones" id="opciones">
+                <!-- opciones generadas aquí -->
+                <div style="text-align:center; font-size:0.95rem; color:#666;"></div>
+            </div>
+        </div>
+
+        <div class="estado">
+            <div class="ganaste" id="ganaste"></div>
+        </div>
+    </main>
+
+    <footer>
+        <h2>@Pókemon</h2>
+    </footer>
+
+    <script src="entre.js"></script>
+</body>
+</html>

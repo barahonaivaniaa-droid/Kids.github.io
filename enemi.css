@@ -1,0 +1,438 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color:  #ffffff;
+}
+.carrusel {
+    width: 100%;
+    max-width: 100vw;
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    background-color: #ffffff;
+}
+
+.carrusel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-carrusel linear infinite;
+}
+
+.carrusel-item {
+    width: 300px; 
+    height: 245px;
+    flex-shrink: 0;
+    background-color: #000;
+
+}
+
+.carrusel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+}
+.visor {
+    background-color: rgba(255, 255, 255, 0.658); 
+    padding: 50px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 100px;
+
+}
+
+
+@keyframes scroll-carrusel {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+.encabezado {
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    color: rgb(255, 255, 255);
+    text-shadow: 8px 0px  rgb(5, 5, 5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(39, 39, 35, 0.658); 
+    padding: 10px 20px;
+    border-radius: 8px;
+    z-index: 10; 
+    font-size: 2rem;
+    width: 100%;
+    height: 100%;
+}
+
+
+.img-pokemon{
+    width: 100%;
+    height: 300px;
+}
+
+.cat{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 30px;
+
+}
+
+.car-img{
+    width: 70%;
+    cursor: pointer;
+
+
+}
+
+.car-img:hover{
+    transform: scale(0.9);
+    box-shadow: 0 30px 75px rgb(57, 57, 59);
+}
+
+.amplear{
+    width: 100%;
+    height: 100vh;
+    background-color: #0000008f;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.amplear img{
+    width: 90%;
+    max-width: 500px;
+}
+
+.amplear {
+    display: none; 
+}
+
+.galery{
+    width: 200px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.galery img{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+}
+
+footer{
+    background-color: rgba(19, 19, 175, 0.877);
+    padding: 40px;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-enca{
+    width: 100%;
+    height: 10px;
+}
+
+.por{
+    background-color:  rgb(19, 19, 175);
+    padding: 40px 20px;
+}
+
+
+
+.grande {
+    position: absolute;
+    top: 47%;     
+    left: 47%;    
+    transform: translate(-50%, -50%);
+    width: 170px;  
+    height: 170px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grande img {
+    width: 300px;
+    height:300px;
+    object-fit: contain;
+}
+
+.nav{
+    background-color:rgb(35, 65, 156) ;
+    display: flex;
+    columns: 3;
+    margin-top: 10px;
+    width: 100%;
+    height: 80px;
+    margin: 0 0 20px 0;
+    justify-content: center;
+}
+
+.nav-items{
+    padding: 30px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 2rem;
+}
+
+.nav-items:hover{
+    background-color: rgb(5, 5, 121);
+    border-radius: 10px;
+}
+
+/* 🎯 Contenedor principal */
+.container4 {
+    max-width: 600px;
+    max-height: 550px;
+    margin: 40px auto;
+    background: linear-gradient(180deg, #d0dbff 0%, #9da1e6 100%);
+    border-radius: 25px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 80, 0.3);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 4px solid rgba(0, 0, 0, 0.1);
+}
+
+.container4:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 100, 0.4);
+}
+
+/* 🎨 Imagen principal */
+.imagen img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 6px solid #ffffff;
+    box-shadow: 0 0 25px #5c6bc0, 0 0 45px rgba(92, 107, 192, 0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagen img:hover {
+    transform: scale(1.1) rotate(-3deg);
+    box-shadow: 0 0 30px #3f51b5, 0 0 50px rgba(63, 81, 181, 0.8);
+}
+
+/* ✨ Nombre del personaje o elemento */
+.nombre h2 {
+    margin-top: 20px;
+    font-size:3rem;
+    color: #11114e;
+    text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.8), 0 0 15px #5c6bc0;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* 🟨 Opciones de respuesta */
+.opciones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.opciones button {
+    background: linear-gradient(180deg,#ff4b4b 0%, #e43b3b 55%, #fff 56%, #fff 100%);
+    color: #0a1230;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    user-select: none;
+    width: 60px;
+    height: 60px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    border: 4px solid rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.opciones button:hover {
+    transform: translateY(-6px) scale(1.08);
+    background: linear-gradient(180deg, #ffe94d 0%, #ffb84d 100%);
+    box-shadow: 0 12px 25px rgba(255, 193, 7, 0.4);
+}
+
+/* 🕹 Estado del juego */
+.estado {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #222;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(100, 100, 255, 0.2);
+    height: 50px;
+}
+
+.estado p {
+    font-size: 1.6rem;
+    color: #1a237e;
+    text-shadow: 0 0 6px rgba(100, 100, 255, 0.4);
+}
+
+/* 🏆 Mensaje de resultado */
+.mensaje {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #11054b;
+    font-size: 1.8rem;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 2px 2px 0 rgba(0, 0, 0, 0.1);
+    animation: aparecer 1s ease-out forwards;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* 🔁 Botón de reinicio */
+.reinicio {
+    margin-top: 30px;
+}
+
+#btnReiniciar {
+    background: linear-gradient(90deg, #070070, #2e5cff);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 220px;
+    height: 50px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+#btnReiniciar:hover {
+    background: linear-gradient(180deg, #ffe94d 0%, #ffb84d 100%);
+    color: #070070;
+    transform: scale(1.08);
+    box-shadow: 0 12px 24px rgba(63, 81, 181, 0.4);
+}
+
+/* 🎉 Mensaje final “Ganaste” */
+.ganaste {
+    font-size: 1.6rem;
+    color: #240597;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 14px;
+    text-align: center;
+    font-weight: bold;
+    animation: brillarTexto 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes brillarTexto {
+    from { text-shadow: 0 0 5px #5c6bc0, 0 0 10px #3f51b5; }
+    to { text-shadow: 0 0 15px #7986cb, 0 0 25px #1a237e; }
+}
+
+/* 📱 Responsive */
+@media (max-width:720px) {
+    .container4 {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .imagen img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .nombre h2 {
+        font-size: 2.2rem;
+    }
+
+    .opciones button {
+        width: 60px;
+        height: 60px;
+        font-size: 1.3rem;
+    }
+
+    #btnReiniciar {
+        width: 180px;
+        height: 50px;
+    }
+}
+
+/* ⚡ Extra: animación al aparecer el contenedor */
+@keyframes aparecerContenedor {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.container4 {
+    animation: aparecerContenedor 0.6s ease-out forwards;
+}
+/* ==== MENSAJES UNIFICADOS ==== */
+.mensaje-exito,
+.mensaje-info,
+.mensaje-error {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 18px 28px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  z-index: 9999;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  animation: aparecer 0.4s ease-out;
+}
+
+.mensaje-exito {
+  background: #3bff80;
+  color: #054a1f;
+}
+
+.mensaje-info {
+  background: #fff59d;
+  color: #5a4a00;
+}
+
+.mensaje-error {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translate(-50%, -20px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
